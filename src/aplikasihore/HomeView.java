@@ -74,7 +74,6 @@ public class HomeView extends javax.swing.JFrame {
         lblWelcome.setText("Selamat Datang");
 
         bBiodata.setBackground(new java.awt.Color(255, 255, 0));
-        bBiodata.setForeground(new java.awt.Color(255, 255, 153));
         bBiodata.setText("Biodata");
         bBiodata.addActionListener(this::bBiodataActionPerformed);
 
@@ -89,16 +88,16 @@ public class HomeView extends javax.swing.JFrame {
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel2Layout.createSequentialGroup()
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                 .addComponent(bBiodata)
-                .addGap(22, 22, 22))
+                .addGap(94, 94, 94))
         );
         jPanel2Layout.setVerticalGroup(
             jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel2Layout.createSequentialGroup()
                 .addGap(20, 20, 20)
                 .addComponent(lblWelcome)
-                .addGap(117, 117, 117)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 213, Short.MAX_VALUE)
                 .addComponent(bBiodata)
-                .addContainerGap(121, Short.MAX_VALUE))
+                .addGap(25, 25, 25))
         );
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
