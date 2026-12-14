@@ -36,9 +36,9 @@ public class HomeView extends javax.swing.JFrame {
 
         jPanel1 = new javax.swing.JPanel();
         btnLogout = new javax.swing.JButton();
-        bBiodata = new javax.swing.JButton();
         jPanel2 = new javax.swing.JPanel();
         lblWelcome = new javax.swing.JLabel();
+        bBiodata = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setBackground(new java.awt.Color(51, 51, 255));
@@ -51,35 +51,32 @@ public class HomeView extends javax.swing.JFrame {
         btnLogout.setText("LOGOUT");
         btnLogout.addActionListener(this::btnLogoutActionPerformed);
 
-        bBiodata.setBackground(new java.awt.Color(255, 255, 0));
-        bBiodata.setText("Biodata");
-        bBiodata.addActionListener(this::bBiodataActionPerformed);
-
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
         jPanel1Layout.setHorizontalGroup(
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel1Layout.createSequentialGroup()
                 .addGap(20, 20, 20)
-                .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(btnLogout)
-                    .addComponent(bBiodata))
+                .addComponent(btnLogout)
                 .addContainerGap(26, Short.MAX_VALUE))
         );
         jPanel1Layout.setVerticalGroup(
             jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel1Layout.createSequentialGroup()
-                .addContainerGap(216, Short.MAX_VALUE)
-                .addComponent(bBiodata)
-                .addGap(18, 18, 18)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                 .addComponent(btnLogout)
                 .addGap(20, 20, 20))
         );
 
-        jPanel2.setBackground(new java.awt.Color(51, 51, 255));
+        jPanel2.setBackground(new java.awt.Color(255, 255, 102));
 
         lblWelcome.setForeground(new java.awt.Color(255, 255, 255));
         lblWelcome.setText("Selamat Datang");
+
+        bBiodata.setBackground(new java.awt.Color(255, 255, 0));
+        bBiodata.setForeground(new java.awt.Color(255, 255, 153));
+        bBiodata.setText("Biodata");
+        bBiodata.addActionListener(this::bBiodataActionPerformed);
 
         javax.swing.GroupLayout jPanel2Layout = new javax.swing.GroupLayout(jPanel2);
         jPanel2.setLayout(jPanel2Layout);
@@ -89,13 +86,19 @@ public class HomeView extends javax.swing.JFrame {
                 .addGap(17, 17, 17)
                 .addComponent(lblWelcome)
                 .addContainerGap(166, Short.MAX_VALUE))
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, jPanel2Layout.createSequentialGroup()
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addComponent(bBiodata)
+                .addGap(22, 22, 22))
         );
         jPanel2Layout.setVerticalGroup(
             jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel2Layout.createSequentialGroup()
                 .addGap(20, 20, 20)
                 .addComponent(lblWelcome)
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addGap(117, 117, 117)
+                .addComponent(bBiodata)
+                .addContainerGap(121, Short.MAX_VALUE))
         );
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
